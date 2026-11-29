@@ -1,0 +1,6 @@
+weather\LocationTest.class
+weather\TestDataProvider.class
+weather\WeatherDataProviderFailTest.class
+weather\WeatherServiceTest.class
+weather\WeatherCLITest.class
+weather\WeatherDataTest.class

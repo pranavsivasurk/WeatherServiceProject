@@ -1,0 +1,14 @@
+weather\model\WeatherCompareResult.class
+weather\provider\OpenMeteoWeatherProvider.class
+weather\TargetLocation.class
+weather\exception\InvalidLocationException.class
+weather\Main.class
+weather\model\StrongestWindResult.class
+weather\model\Location.class
+weather\model\WeatherSummary.class
+weather\model\WeatherData.class
+weather\provider\WeatherDataProvider.class
+weather\cli\WeatherCLI.class
+weather\exception\WeatherApiException.class
+weather\service\WeatherService.class
+weather\exception\WeatherDataException.class
