@@ -1,4 +1,4 @@
-# CS 342 Weather Information Service — Project
+# Weather Information Service — Project
 
 ## Team Members
 Pranavsiva Sureshkumar
