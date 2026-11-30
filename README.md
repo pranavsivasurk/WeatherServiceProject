@@ -18,6 +18,21 @@ mvn clean test
 
 The major components of this project, are split into the following layers,model,exception, provider, service, and CLI layers for loose coupled classes that are easily modifiable in the future. The CLI contains the startInterface method to start the Application, and designs how the output should be formatted. While the logic of creating the output, lives in the Service layer, or the WeatherService class. The WeatherService class has the core logic to create the output, for example it has the dependency injection to the WeatherProvider, and can call the API and put the current weather for a given location, only this class has access to the WeatherProvider than can call the API and the Provider layer. Main's sole purpose is to call the CLI method startInterface to start the application, and have all the locations in the list, that are supported by the program.The model layer is used to structure and hold the Weather Data, Location Data, and WeatherService method output for it.It also neatly format the variables into classes so that its easily readable and understandable.
 
+## Example Application Commands & Output
+### Strongest Wind Output
+<img width="938" height="164" alt="Screenshot 2026-11-29 191934" src="https://github.com/user-attachments/assets/1ad5d936-3dc5-4470-8187-ece0bd78e9d1" />
+
+- The above image shows the additional feature that I implemented, where  WeatherService checks the list of supported locations and finds the location with the highest wind speed.
+### Compare  Output
+<img width="1249" height="458" alt="Screenshot 2026-11-29 191943" src="https://github.com/user-attachments/assets/52802c61-6803-4725-8c15-5a9db26bde6d" />
+- The above image showcases the repurposed renderBar function, which makes the comparison between 2 supported locations more visually appealing by comparing the temperature, apparent temperature, and wind speed.
+
+### Current Weather Output
+
+<img width="1466" height="189" alt="Screenshot 2026-11-29 192006" src="https://github.com/user-attachments/assets/17798ce7-3f59-42bc-a6d5-f9e89b5fc0f1" />
+- The above image shows the application getting the current weather data for Los Angeles and formatting the output through the CLI layer.
+
+
 ## Interfaces
 
 The interface that I used is WeatherDataProvider, because this allows for us to change the not only the OpenMeteoWeatherProvider down the line, it also allows for us to be able to use a FakeProvider in our test cases. Interfaces are mainly used like a contract, it just tells us what futureProviders should have and what methods they would need to have met the contract requirements.
