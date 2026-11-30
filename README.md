@@ -1,7 +1,9 @@
 # Weather Information Service — Project
+This Project implements a weather information service using Java and the Open-Meteo API. The application allows users to get current weather data, compare weather data between supporting locations, and finding the location with the highest wind speed through a command-line interface.
 
 ## Team Members
 Pranavsiva Sureshkumar
+
 ## Running the Application
 In order to build the program run the following:
 ```bash
@@ -17,6 +19,13 @@ mvn clean test
 ## Design
 
 The major components of this project, are split into the following layers,model,exception, provider, service, and CLI layers for loose coupled classes that are easily modifiable in the future. The CLI contains the startInterface method to start the Application, and designs how the output should be formatted. While the logic of creating the output, lives in the Service layer, or the WeatherService class. The WeatherService class has the core logic to create the output, for example it has the dependency injection to the WeatherProvider, and can call the API and put the current weather for a given location, only this class has access to the WeatherProvider than can call the API and the Provider layer. Main's sole purpose is to call the CLI method startInterface to start the application, and have all the locations in the list, that are supported by the program.The model layer is used to structure and hold the Weather Data, Location Data, and WeatherService method output for it.It also neatly format the variables into classes so that its easily readable and understandable.
+
+## Technologies Used
+- Java 25
+- Maven
+- JUnit
+- Open-Meteo API
+
 
 ## Example Application Commands & Output
 ### Strongest Wind Output
